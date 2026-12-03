@@ -1,0 +1,664 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Método 15 Dias de Dreads</title>
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Estrutura: dobra com preço > números > sobre a Dreadlocks e Beleza > oportunidade > aulas > vídeo
+   > resultados reais (carrossel com ampliação) > mensagens de alunos > para quem é > oferta
+   > garantia e suporte > perguntas > CTA final em faixa cheia.
+   Paleta: carvão quente, creme e dourado como único acento. */
+:root {
+  --bg: #0F0E0C;
+  --bg-2: #171512;
+  --line: #2A2722;
+  --fg: #F4EFE3;
+  --muted: #AFA796;
+  --gold: #E2B04A;
+  --gold-ink: #1A1305;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 16px/1.6 var(--sans);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  overflow-x: hidden;
+}
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; }
+section { padding-block: clamp(52px, 8vw, 96px); border-top: 1px solid var(--line); }
+.eyebrow { font: 600 12px/1.2 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 0; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; text-wrap: balance; line-height: 1.1; margin: 0; }
+h1 { font-size: clamp(2.1rem, 6vw, 4rem); letter-spacing: -.02em; }
+h2 { font-size: clamp(1.7rem, 4.2vw, 2.7rem); letter-spacing: -.015em; margin-top: 14px; }
+h3 { font-size: 1.2rem; font-family: var(--sans); font-weight: 600; }
+p { margin: 0; max-width: 62ch; }
+.lead { font-size: 1.08rem; color: var(--muted); margin-top: 18px; }
+.cta {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 58px; padding: 16px 24px; border-radius: 999px;
+  background: var(--gold); color: var(--gold-ink);
+  font: 700 15px/1.25 var(--sans); letter-spacing: .02em; text-decoration: none;
+  box-shadow: 0 12px 32px -12px rgba(226,176,74,.55);
+  transition: transform .2s ease, filter .2s ease;
+}
+.cta:hover { filter: brightness(1.05); transform: translateY(-1px); }
+.cta-glow { animation: cta-glow 2s ease-in-out infinite; }
+@keyframes cta-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(226,176,74,.5), 0 0 22px 2px rgba(226,176,74,.4); }
+  50% { box-shadow: 0 0 0 10px rgba(226,176,74,0), 0 0 40px 8px rgba(255,220,130,.65); }
+}
+.cta:focus-visible, a:focus-visible, [data-zoom]:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; }
+.btn-ghost {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 52px;
+  padding: 14px 22px; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold);
+  font: 600 15px/1.25 var(--sans); text-decoration: none; text-align: center;
+}
+.note { font-size: 13px; color: var(--muted); margin-top: 12px; text-align: center; }
+
+/* Dobra principal */
+.hero { padding-top: clamp(28px, 6vw, 64px); padding-bottom: clamp(48px, 7vw, 80px); border-top: 0; }
+.pre {
+  display: inline-block; max-width: 100%; padding: 12px 18px; border-radius: 14px;
+  font: 700 13px/1.45 var(--sans); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--gold-ink); background: linear-gradient(135deg, #F6D27A, var(--gold));
+  animation: pre-glow 2.2s ease-in-out infinite;
+}
+@keyframes pre-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(226,176,74,.55), 0 0 18px 2px rgba(226,176,74,.35); }
+  50% { box-shadow: 0 0 0 10px rgba(226,176,74,0), 0 0 34px 8px rgba(255,220,130,.6); }
+}
+.hero h1 { margin-top: 18px; }
+.hero h1 em { font-style: normal; color: var(--gold); }
+.hero-grid { display: grid; gap: 32px; grid-template-columns: 1fr; align-items: start; }
+.price-card { background: var(--bg-2); border: 1px solid var(--line); border-radius: 18px; padding: clamp(22px, 4vw, 32px); }
+.price-card .k { font: 600 12px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.price-card .old { margin-top: 14px; color: var(--muted); }
+.price-card .old s { font-size: 1rem; }
+.price-card .big { font: 700 clamp(3.2rem, 10vw, 4.4rem)/1 var(--serif); color: var(--gold); margin-top: 6px; font-variant-numeric: tabular-nums; }
+.price-card .terms { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.price-card .cta { margin-top: 22px; }
+.checks { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 8px; font-size: 14px; color: var(--muted); }
+.checks li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
+
+/* Números */
+.strip { display: grid; grid-template-columns: repeat(3, 1fr); border-block: 1px solid var(--line); }
+.strip div { padding: 26px 8px; text-align: center; }
+.strip div + div { border-left: 1px solid var(--line); }
+.strip b { display: block; font: 700 clamp(1.6rem, 5vw, 2.3rem)/1 var(--serif); color: var(--gold); font-variant-numeric: tabular-nums; }
+.strip span { display: block; margin-top: 8px; font-size: 13px; color: var(--muted); }
+
+/* Cartões */
+.grid2 { display: grid; gap: 16px; margin-top: 36px; grid-template-columns: 1fr; }
+.card { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 26px; }
+.card p { margin-top: 10px; color: var(--muted); font-size: 15px; }
+.stats3 { display: grid; gap: 12px; margin-top: 36px; grid-template-columns: 1fr; }
+.stats3 .card .v { font: 700 2rem/1 var(--serif); color: var(--gold); font-variant-numeric: tabular-nums; }
+
+/* Faixa de destaque */
+.band { background: var(--gold); color: var(--gold-ink); padding: 18px 20px; border-radius: 8px; text-align: center; }
+.band h2 { margin: 0; font-family: var(--sans); font-weight: 800; text-transform: uppercase; font-size: clamp(1.2rem, 3.6vw, 1.9rem); letter-spacing: .01em; line-height: 1.15; }
+
+/* Aulas em ícones */
+.lessons { list-style: none; padding: 0; margin: 40px 0 0; display: grid; gap: 32px 12px; grid-template-columns: repeat(2, 1fr); text-align: center; }
+.lessons .ico { width: 84px; height: 84px; margin: 0 auto; border-radius: 50%; background: var(--fg); color: var(--gold-ink); display: grid; place-items: center; transition: transform .3s ease; }
+.lessons li:hover .ico { transform: translateY(-4px) rotate(-4deg); }
+.lessons .ico svg { width: 38px; height: 38px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.lessons h3 { margin-top: 16px; font-size: 1rem; }
+.lessons p { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+
+/* Espaços reservados */
+.slot { border: 1px dashed #3A352C; border-radius: 16px; background: var(--bg-2); padding: 36px 20px; text-align: center; color: var(--muted); }
+.slot strong { display: block; color: var(--fg); font: 500 1.1rem/1.3 var(--serif); margin-bottom: 6px; }
+.slot p { margin: 0 auto; font-size: 14px; }
+
+/* Sobre a empresa */
+.about { display: grid; gap: 28px; grid-template-columns: 1fr; align-items: start; }
+.about-facts { display: grid; gap: 12px; grid-template-columns: 1fr; }
+.about-facts div { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+.about-facts b { display: block; font: 700 2rem/1 var(--serif); color: var(--gold); font-variant-numeric: tabular-nums; }
+.about-facts span { display: block; margin-top: 8px; color: var(--muted); font-size: 14px; }
+.founder { margin: 0; }
+.founder img { display: block; width: 100%; max-width: 420px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); }
+.founder figcaption { margin-top: 14px; }
+.founder figcaption b { display: block; font: 700 1.1rem/1.3 var(--sans); color: var(--fg); }
+.founder figcaption span { color: var(--muted); font-size: 14px; }
+.mat { display: grid; gap: 28px; margin-top: 32px; }
+.mat-img img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); cursor: zoom-in; }
+.mat-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.mat-list li { position: relative; padding-left: 30px; color: var(--muted); }
+.mat-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--gold); font-weight: 700; }
+.mat-list li b { color: var(--fg); font-weight: 600; }
+.mat-time { margin-top: 28px; }
+
+/* Resultados reais: carrossel no telemóvel, grelha no computador */
+.gallery {
+  display: flex; gap: 14px; margin-top: 36px;
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0;
+  padding-bottom: 12px; scrollbar-width: none;
+  margin-inline: calc(-1 * max(16px, env(safe-area-inset-left, 0px)));
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+}
+.gallery::-webkit-scrollbar { display: none; }
+.shot {
+  flex: 0 0 74%; margin: 0; scroll-snap-align: start;
+  border-radius: 18px; overflow: hidden; border: 1px solid var(--line);
+  background: var(--bg-2); box-shadow: 0 18px 40px -24px rgba(0,0,0,.8);
+}
+.shot img {
+  width: 100%; height: auto; cursor: zoom-in;
+  filter: contrast(1.04) saturate(1.06);
+  transition: transform .6s cubic-bezier(.2,.7,.2,1);
+}
+.hint { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.locations { margin-top: 28px; color: var(--muted); font-size: 15px; }
+.locations strong { color: var(--fg); font-weight: 600; }
+
+/* Mensagens de alunos: uma de cada vez, a rodar sozinha */
+.wa {
+  display: flex; max-width: 360px; margin: 36px auto 0;
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  border-radius: 18px;
+}
+.wa::-webkit-scrollbar { display: none; }
+.wa .shot { flex: 0 0 100%; max-width: none; scroll-snap-align: start; background: transparent; border: 0; box-shadow: none; }
+.wa .shot img { border-radius: 18px; border: 1px solid var(--line); cursor: zoom-in; }
+.wa-dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.wa-dots button {
+  width: 10px; height: 10px; padding: 0; border-radius: 50%; border: 0;
+  background: var(--line); cursor: pointer; transition: background .3s ease, transform .3s ease;
+}
+.wa-dots button[aria-current="true"] { background: var(--gold); transform: scale(1.25); }
+
+/* Ampliação ao toque/clique */
+.lb {
+  position: fixed; inset: 0; z-index: 100; background: rgba(8,7,5,.94);
+  display: grid; place-items: center; padding: 20px;
+}
+.lb[hidden] { display: none; }
+.lb img { max-width: 100%; max-height: 88vh; width: auto; height: auto; border-radius: 14px; }
+.lb-close {
+  position: absolute; top: max(14px, env(safe-area-inset-top, 0px)); right: 16px;
+  width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line);
+  background: var(--bg-2); color: var(--fg); font: 400 26px/1 var(--sans); cursor: pointer;
+}
+
+/* VSL com brilho cinza-branco à volta */
+.vsl { display: flex; justify-content: center; margin-top: 36px; }
+.vsl-frame {
+  width: 100%; max-width: 360px; padding: 6px; border-radius: 24px;
+  background: linear-gradient(160deg, #F7F8FA, #9CA3AD 45%, #F7F8FA);
+  animation: vsl-glow 3.2s ease-in-out infinite;
+}
+.vsl-frame video { display: block; width: 100%; height: auto; border-radius: 19px; background: #000; }
+@keyframes vsl-glow {
+  0%, 100% { box-shadow: 0 0 18px 2px rgba(236,239,244,.35), 0 0 48px 10px rgba(200,206,214,.16); }
+  50% { box-shadow: 0 0 30px 4px rgba(236,239,244,.6), 0 0 80px 16px rgba(200,206,214,.28); }
+}
+
+/* Para quem é */
+.audience { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 12px; grid-template-columns: 1fr; }
+.audience li { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: grid; grid-template-columns: 14px 1fr; gap: 14px; align-items: start; }
+.audience li::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); margin-top: 6px; }
+
+/* Oferta */
+.offer { display: grid; gap: 24px; margin-top: 36px; grid-template-columns: 1fr; }
+.math { border-left: 2px solid var(--gold); padding-left: 16px; color: var(--muted); }
+.math strong { color: var(--fg); font-weight: 600; }
+
+/* Garantia e suporte */
+.guarantee { text-align: center; display: grid; gap: 20px; justify-items: center; }
+.seal {
+  width: 132px; height: 132px; border-radius: 50%; border: 0;
+  background: radial-gradient(circle at 35% 30%, #F6D27A, var(--gold) 60%, #B88424);
+  display: grid; place-content: center; text-align: center; color: var(--gold-ink);
+  font: 700 2.2rem/1 var(--serif); box-shadow: inset 0 0 0 6px var(--bg), inset 0 0 0 7px var(--line);
+}
+.seal small { font: 600 11px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-ink); margin-top: 6px; }
+.guarantee p { color: var(--muted); }
+.gh { font-family: var(--sans); font-weight: 800; text-transform: uppercase; font-size: clamp(1.5rem, 4vw, 2.2rem); letter-spacing: 0; line-height: 1.15; }
+.points { display: grid; gap: 12px; margin-top: 28px; text-align: left; grid-template-columns: 1fr; }
+.points div { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+.points b { display: block; font-weight: 600; }
+.points span { color: var(--muted); font-size: 15px; }
+.support { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-top: 28px; text-align: left; width: 100%; }
+.support b { display: block; font-weight: 600; }
+.support p { color: var(--muted); font-size: 15px; margin-top: 6px; }
+.support .btn-ghost { margin-top: 16px; width: 100%; }
+
+/* Perguntas */
+details { background: var(--bg-2); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+details + details { margin-top: 10px; }
+summary { cursor: pointer; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--gold); font-size: 1.3rem; line-height: 1; }
+details[open] summary::after { content: "–"; }
+details p { margin-top: 12px; color: var(--muted); font-size: 15px; }
+.faq { margin-top: 36px; }
+
+/* CTA final em faixa cheia */
+.final-band {
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(226,176,74,.22), transparent 60%),
+    var(--bg-2);
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding-block: clamp(60px, 10vw, 110px);
+}
+.final-band h2 { margin-inline: auto; max-width: 20ch; }
+.final-band .cta { max-width: 480px; margin: 28px auto 0; }
+
+footer { border-top: 1px solid var(--line); padding-block: 28px 40px; color: var(--muted); font-size: 13px; text-align: center; }
+footer a { color: var(--gold); }
+.logo { display: block; width: 84px; height: 84px; object-fit: cover; border-radius: 18px; border: 1px solid var(--line); margin-inline: auto; }
+.hero .logo { margin-bottom: 22px; }
+.about .logo { width: 64px; height: 64px; border-radius: 14px; margin: 0 0 16px; }
+footer .logo { width: 64px; height: 64px; border-radius: 14px; margin: 0 auto 14px; }
+
+@media (min-width: 720px) {
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+  .strip { grid-template-columns: repeat(3, 1fr); }
+  .grid2 { grid-template-columns: 1fr 1fr; }
+  .stats3 { grid-template-columns: repeat(3, 1fr); }
+  .lessons { grid-template-columns: repeat(4, 1fr); }
+  .about { grid-template-columns: 1.1fr .9fr; }
+  .about-facts { grid-template-columns: 1fr 1fr; }
+  .gallery {
+    display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible;
+    margin-inline: 0; padding-inline: 0; scroll-snap-type: none;
+  }
+  .shot { flex: none; }
+  .shot:hover img { transform: scale(1.04); }
+  .hint { display: none; }
+  .wa .shot:hover img { transform: scale(1.02); }
+  .audience { grid-template-columns: 1fr 1fr; }
+  .offer { grid-template-columns: 1fr 1fr; align-items: center; }
+  .points { grid-template-columns: 1fr 1fr; }
+  .guarantee { text-align: left; grid-template-columns: auto 1fr; justify-items: start; align-items: center; }
+  .support { width: auto; }
+  .support .btn-ghost { width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+</style>
+
+<body>
+<main class="wrap">
+
+  <!-- DOBRA PRINCIPAL -->
+  <header class="hero">
+    <img class="logo" src="img/logo.jpg" alt="Logótipo Dreadlocks e Beleza" width="84" height="84">
+    <div class="hero-grid">
+      <div>
+        <p class="pre">Atenção: para quem vive na Europa e procura uma nova fonte de rendimento, extra ou principal, a partir de casa.</p>
+        <h1>O Método da Dreadlocks e Beleza: o método de 15 dias que transforma qualquer iniciante num aplicador de dreads que cobra <em>€100 a €180</em> por cliente, sem sair de casa.</h1>
+        <p class="lead">Descobre a técnica passo a passo para criar, aplicar e dar manutenção em dreadlocks com acabamento profissional. Mesmo que nunca tenhas pegado numa agulha de croché, e aprende exatamente como atrair clientes na tua cidade usando a internet.</p>
+        <div id="video" style="margin-top:32px">
+          <p class="eyebrow">Vê o método por dentro</p>
+          <div class="vsl" style="margin-top:14px">
+            <div class="vsl-frame">
+              <video controls playsinline preload="metadata" src="media/vsl.mp4" aria-label="Vídeo de apresentação do Método 15 Dias de Dreads"></video>
+            </div>
+          </div>
+          <a class="cta" href="https://pay.hotmart.com/K108506137G?off=tf2kvaqr" target="_blank" rel="noopener" style="margin-top:24px;max-width:360px;margin-inline:auto">Começar o método agora por €26,99</a>
+        </div>
+      </div>
+      <aside class="price-card" id="oferta">
+        <p class="k">Acesso completo ao método</p>
+        <p class="old">De <s>€97,00</s> por apenas</p>
+        <p class="big">€26,99</p>
+        <p class="terms">Pagamento único · Acesso vitalício · Sem mensalidades</p>
+        <a class="cta" href="https://pay.hotmart.com/K108506137G?off=tf2kvaqr" target="_blank" rel="noopener">Garantir o acesso por €26,99</a>
+        <ul class="checks">
+          <li>Garantia incondicional de 7 dias</li>
+          <li>Compra processada pela Hotmart</li>
+          <li>Acesso imediato no e-mail após o pagamento</li>
+        </ul>
+      </aside>
+    </div>
+  </header>
+
+  <!-- NÚMEROS -->
+  <div class="strip">
+    <div><b>7</b><span>aulas diretas ao ponto</span></div>
+    <div><b>15</b><span>dias para começar</span></div>
+    <div><b>€180+</b><span>por cada atendimento</span></div>
+  </div>
+
+  <!-- SOBRE A EMPRESA -->
+  <section>
+    <div class="about">
+      <figure class="founder">
+        <img src="img/fundador.jpg" alt="Kissanga António, fundador da Dreadlocks e Beleza" loading="lazy">
+        <figcaption><b>Kissanga António</b><span>Fundador da Dreadlocks e Beleza · Luanda, Angola</span></figcaption>
+      </figure>
+      <div>
+        <img class="logo" src="img/logo.jpg" alt="Logótipo Dreadlocks e Beleza" width="64" height="64">
+        <p class="eyebrow">Quem está por trás do método</p>
+        <h2>Do primeiro atendimento em casa a uma marca angolana.</h2>
+        <p class="lead">O Kissanga António é um jovem angolano, residente em Luanda, que se apaixonou pelos dreadlocks por curiosidade em 2015. Desde então, dedicou-se a procurar conhecimento e certificações, até começar os primeiros atendimentos em casa e ao domicílio. Foi aí que percebeu a importância de construir um negócio no digital, o primeiro passo para expandir a sua marca ao mundo.</p>
+        <p class="lead">Hoje, a empresa conta com mais de 5 funcionários e vários seguidores. Ajuda pessoas singulares e empresas de beleza a acrescentar serviços e a criar estratégias digitais para alcançar os seus objetivos. Vive totalmente do trabalho com dreadlocks e está a construir uma marca forte no seu país de origem, contribuindo para o desenvolvimento de Angola. Formar profissionais qualificados, também para o mercado europeu, onde esta profissão é bem mais valorizada, faz parte dessa missão.</p>
+        <p class="lead">Por isso, o Método 15 Dias está a ser oferecido por apenas €26,99.</p>
+      </div>
+      <div class="about-facts">
+        <div><b>+8 anos</b><span>no mercado de dreads e beleza</span></div>
+        <div><b>Angola</b><span>atendimento em todo o território</span></div>
+        <div><b>Online</b><span>formação para alunos de vários países</span></div>
+        <div><b>5000+</b><span>pessoas já atendidas, com mais de 8 anos de experiência</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPORTUNIDADE -->
+  <section>
+    <p class="eyebrow">A oportunidade na Europa</p>
+    <h2>Porque é que os aplicadores de dreads são tão bem pagos na Europa?</h2>
+    <p class="lead">Os serviços de estética e cabelo especializados são caríssimos e têm listas de espera enormes. Enquanto a maioria das pessoas trabalha horas a fio por um ordenado mínimo, existe um mercado lucrativo e com pouquíssima concorrência qualificada.</p>
+    <div class="stats3">
+      <div class="card">
+        <div class="v">Alta</div>
+        <h3 style="margin-top:14px">Procura, baixa oferta</h3>
+        <p>Milhares de pessoas procuram profissionais de confiança para fazer ou manter os seus dreads, mas há poucos especialistas disponíveis.</p>
+      </div>
+      <div class="card">
+        <div class="v">€180–200</div>
+        <h3 style="margin-top:14px">Ticket alto</h3>
+        <p>Uma única aplicação ou manutenção completa na Europa custa facilmente esse valor, ou mais, dependendo do comprimento.</p>
+      </div>
+      <div class="card">
+        <div class="v">€720+</div>
+        <h3 style="margin-top:14px">Por mês com 1 cliente por semana</h3>
+        <p>Atende na sala de casa, ao fim de semana ou nos teus tempos livres. Basta 1 cliente por semana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAL -->
+  <section>
+    <p class="eyebrow">Um negócio completo, chave na mão</p>
+    <h2>Não é apenas um curso de cabelo.</h2>
+    <p class="lead">Muitos cursos ensinam apenas a técnica e deixam-te perdido sem saber como arranjar clientes. O Método 15 Dias resolve os dois maiores problemas de quem começa do zero.</p>
+    <div class="grid2">
+      <article class="card">
+        <p class="eyebrow">Problema 1</p>
+        <h3 style="margin-top:12px">A técnica perfeita</h3>
+        <p>Vais aprender a fazer dreads limpos, firmes e sem dor, para que os teus clientes fiquem apaixonados pelo resultado e te recomendem aos amigos.</p>
+      </article>
+      <article class="card">
+        <p class="eyebrow">Problema 2</p>
+        <h3 style="margin-top:12px">A máquina de clientes</h3>
+        <p>De nada serve seres bom se ninguém te conhece. Vou mostrar-te como montar a tua montra digital e fazer anúncios simples para o telemóvel tocar com pedidos de marcação na tua zona.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESULTADOS REAIS -->
+  <section id="prova-social">
+    <p class="eyebrow">Resultados reais</p>
+    <h2>Clientes reais, antes e depois do trabalho da Dreadlocks e Beleza.</h2>
+    <p class="hint">Desliza para o lado para ver mais. Toca numa foto para a ampliar.</p>
+    <div class="gallery">
+      <figure class="shot"><img data-zoom src="img/p01.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p02.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p03.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p04.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p05.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p06.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p07.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p08.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p09.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p10.jpg" alt="Resultado real de dreads, antes e depois" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p11.jpg" alt="Resultado real de dreads" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p12.jpg" alt="Resultado real de dreads" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/p13.jpg" alt="Resultado real de dreads" loading="lazy"></figure>
+    </div>
+    <p class="locations"><strong>Alunos e clientes em:</strong> Portugal (Lisboa e Porto), França, Bélgica, Rio Grande do Sul (Brasil), Angola e Luanda.</p>
+  </section>
+
+  <!-- AULAS -->
+  <section>
+    <div class="band"><h2>Sete aulas, do material ao primeiro cliente pagante.</h2></div>
+    <ol class="lessons">
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/></svg></span><div><h3>Materiais e preparação</h3><p>Tudo o que precisas para começar com um investimento mínimo. Onde comprar as agulhas certas na Europa e como preparar o cabelo do cliente.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></span><div><h3>Divisão e base perfeita</h3><p>O segredo dos profissionais. Como dividir o couro cabeludo de forma simétrica para que os dreads caiam perfeitamente.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19L17 7"/><path d="M14 4a3 3 0 1 1 0 6"/></svg></span><div><h3>A técnica de construção</h3><p>Como manusear a agulha de croché com rapidez e precisão para criar dreads resistentes, sem frizz e com acabamento natural.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3c4 4 4 14 0 18"/><path d="M12 3c4 4 4 14 0 18"/><path d="M17 3c4 4 4 14 0 18"/></svg></span><div><h3>Extensões e manutenção</h3><p>Como aplicar extensões para clientes que querem dreads longos na hora, e como fazer a manutenção da raiz, o serviço que te garante clientes fixos todos os meses.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><div><h3>A tua página profissional</h3><p>Como criar um perfil no Instagram ou TikTok que transmite autoridade imediata, mesmo que tenhas acabado de começar.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/></svg></span><div><h3>Fotografia que vende</h3><p>Como tirar fotos e gravar vídeos curtos dos teus trabalhos com o telemóvel para despertar o desejo imediato em quem vê.</p></div></li>
+      <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg></span><div><h3>Tráfego pago para iniciantes</h3><p>Como investir poucos euros em anúncios no Instagram e Facebook, dirigidos a pessoas que moram perto de ti e têm interesse em dreads.</p></div></li>
+    </ol>
+  </section>
+
+  <!-- MATERIAIS E TEMPO -->
+  <section>
+    <p class="eyebrow">Antes de começar</p>
+    <h2>Os materiais essenciais, e quanto tempo por dia.</h2>
+    <div class="mat">
+      <figure class="mat-img"><img data-zoom src="img/materiais.jpg" alt="Materiais essenciais: agulhas de crochê, gel cera, elástico, extensão, óleo natural e hidratante espumante" loading="lazy"></figure>
+      <ul class="mat-list">
+        <li><b>Agulhas de crochê</b> para construir os dreads.</li>
+        <li><b>Gel cera</b> para fixação forte e brilho natural.</li>
+        <li><b>Elástico</b> para dividir e prender a base.</li>
+        <li><b>Extensão</b> (se for aplicação com material do cliente ou teu).</li>
+        <li><b>Qualquer óleo do cabelo</b>, desde que seja natural.</li>
+        <li><b>Hidratante espumante</b> para brilho e maciez após o acabamento.</li>
+      </ul>
+    </div>
+    <div class="about-facts mat-time">
+      <div><b>2h por dia</b><span>é o tempo que vais dedicar à formação. Assiste ao método sempre que precisares.</span></div>
+      <div><b>1.ª semana</b><span>se treinares todos os dias, já consegues fazer dreads, fazer manutenção e começar a cobrar pelos teus serviços.</span></div>
+    </div>
+    <p class="note" style="margin-top:20px">A prática faz o mestre.</p>
+  </section>
+
+  <!-- MENSAGENS DE ALUNOS -->
+  <section>
+    <p class="eyebrow">O que dizem os alunos</p>
+    <h2>Mensagens reais de alunos e clientes.</h2>
+    <div class="wa">
+      <figure class="shot"><img data-zoom src="img/w01.jpg" alt="Mensagem real de aluna no WhatsApp" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/w02.jpg" alt="Mensagem real de aluna no WhatsApp" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/w03.jpg" alt="Mensagem real de aluna no WhatsApp" loading="lazy"></figure>
+      <figure class="shot"><img data-zoom src="img/w04.jpg" alt="Mensagem real de cliente no WhatsApp sobre a manutenção dos dreads" loading="lazy"></figure>
+    </div>
+    <div class="wa-dots" id="wa-dots" aria-label="Escolher mensagem"></div>
+  </section>
+
+  <!-- PARA QUEM É -->
+  <section>
+    <p class="eyebrow">Para quem é este curso</p>
+    <h2>Se alguma destas frases te descreve, este método foi feito para ti.</h2>
+    <ul class="audience">
+      <li>Estás desempregado ou queres deixar um trabalho cansativo e mal pago.</li>
+      <li>Já trabalhas, mas precisas de uma renda extra sólida ao fim de semana.</li>
+      <li>És cabeleireiro ou barbeiro e queres aumentar o valor da tua hora com um serviço exclusivo.</li>
+      <li>Nunca trabalhaste com cabelo, mas queres aprender uma profissão lucrativa.</li>
+    </ul>
+  </section>
+
+  <!-- OFERTA -->
+  <section>
+    <p class="eyebrow">A oferta</p>
+    <h2>Quanto vale aprender uma profissão que te paga €200 por atendimento?</h2>
+    <div class="offer">
+      <div>
+        <p class="lead" style="margin-top:0">Um curso presencial de dreadlocks na Europa custa entre €400 e €800, exige deslocações e muitas vezes não te ensina a vender o teu serviço.</p>
+        <p class="math" style="margin-top:24px"><strong>Faz as contas:</strong> com apenas 15% do valor do teu primeiro cliente, já pagaste o curso inteiro. O resto é lucro limpo no teu bolso.</p>
+        <p class="note" style="text-align:left;margin-top:18px">Os resultados variam de pessoa para pessoa e dependem da dedicação de cada aluno.</p>
+      </div>
+      <aside class="price-card">
+        <p class="k">Acesso completo às 7 aulas</p>
+        <p class="old">De <s>€97,00</s></p>
+        <p class="big">€26,99</p>
+        <p class="terms">Pagamento único · Acesso vitalício · Sem mensalidades</p>
+        <a class="cta" href="https://pay.hotmart.com/K108506137G?off=tf2kvaqr" target="_blank" rel="noopener">Quero entrar no método hoje</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- GARANTIA E SUPORTE -->
+  <section>
+    <div class="guarantee">
+      <div class="seal" aria-hidden="true">7<small>dias</small></div>
+      <div>
+        <p class="eyebrow">Risco zero</p>
+        <h2 class="gh">Garantia incondicional de 7 dias.</h2>
+        <p class="lead">Entra, assiste às aulas e vê a qualidade do método por dentro. Se por qualquer motivo achares que este curso não é para ti, basta enviares um e-mail dentro de 7 dias e a Hotmart devolve 100% do teu dinheiro, sem perguntas e sem burocracia.</p>
+        <div class="points">
+          <div><b>Compra segura</b><span>Processada pela Hotmart, a maior plataforma de produtos digitais da Europa e da América Latina.</span></div>
+          <div><b>Acesso imediato</b><span>Assim que o pagamento for confirmado (MB WAY, cartão, PayPal, Klarna e outros), recebes os dados de acesso no e-mail na hora.</span></div>
+        </div>
+        <a class="cta cta-glow" href="https://pay.hotmart.com/K108506137G?off=tf2kvaqr" target="_blank" rel="noopener" style="margin-top:28px;max-width:420px">Garantir a minha vaga agora ✓</a>
+        <div class="support">
+          <b>Suporte direto</b>
+          <p>Tens dúvidas antes ou depois de comprar? Fala connosco no WhatsApp: <strong style="color:var(--fg)">928 125 410</strong>.</p>
+          <a class="btn-ghost" href="https://wa.me/244928125410" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a class="btn-ghost" href="https://chat.whatsapp.com/C7bevrET9UqKC0z8TvfYoF" target="_blank" rel="noopener">Entrar na comunidade de acompanhamento</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERGUNTAS FREQUENTES -->
+  <section class="faq">
+    <p class="eyebrow">Perguntas frequentes</p>
+    <h2>Tudo o que precisas de saber antes de comprar.</h2>
+    <div style="margin-top:32px">
+      <details>
+        <summary>Preciso de experiência com cabelo?</summary>
+        <p>Não. O método foi desenhado para quem nunca pegou numa agulha de croché, desde a preparação do material até à primeira aplicação.</p>
+      </details>
+      <details>
+        <summary>Tenho de pagar mensalidades?</summary>
+        <p>Não. É um pagamento único de €26,99, com acesso vitalício às 7 aulas.</p>
+      </details>
+      <details>
+        <summary>Como recebo o acesso?</summary>
+        <p>Assim que o pagamento for confirmado, recebes os dados de acesso no teu e-mail.</p>
+      </details>
+      <details>
+        <summary>E se não gostar do curso?</summary>
+        <p>Tens 7 dias de garantia incondicional. Pedes o reembolso por e-mail e a Hotmart devolve 100% do valor.</p>
+      </details>
+      <details>
+        <summary>Posso aplicar os dreads em casa?</summary>
+        <p>Sim. Podes atender na sala da tua casa, ao fim de semana ou nos teus tempos livres.</p>
+      </details>
+      <details>
+        <summary>Tenho dúvidas. Com quem falo?</summary>
+        <p>Podes falar connosco no WhatsApp pelo número 928 125 410. Depois de comprares, entras também na comunidade de acompanhamento, onde esclarecemos dúvidas do método.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+</main>
+
+<section class="final-band" id="checkout">
+  <div class="wrap">
+    <h2>Garante a tua vaga no Método 15 Dias.</h2>
+    <p class="lead" style="margin-inline:auto">Por apenas €26,99, pagamento único, acesso vitalício.</p>
+    <a class="cta cta-glow" href="https://pay.hotmart.com/K108506137G?off=tf2kvaqr" target="_blank" rel="noopener">Entrar no Método 15 Dias por €26,99</a>
+    <p class="note">Dúvidas? WhatsApp 928 125 410</p>
+  </div>
+</section>
+
+<footer>
+  <img class="logo" src="img/logo.jpg" alt="Logótipo Dreadlocks e Beleza" width="64" height="64">
+  <p>Dreadlocks e Beleza · Suporte WhatsApp <a href="https://wa.me/244928125410" target="_blank" rel="noopener">928 125 410</a></p>
+  <p style="margin-top:8px">© Dreadlocks e Beleza · Todos os direitos reservados</p>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="lb-close" id="lb-close" type="button" aria-label="Fechar">×</button>
+  <img id="lb-img" alt="">
+</div>
+
+<script>
+(function () {
+  var lb = document.getElementById('lb');
+  var lbImg = document.getElementById('lb-img');
+  var closeBtn = document.getElementById('lb-close');
+  var lastFocus = null;
+
+  function open(img) {
+    lastFocus = img;
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt') || '';
+    lb.hidden = false;
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function close() {
+    lb.hidden = true;
+    lbImg.removeAttribute('src');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('[data-zoom]').forEach(function (img) {
+    img.setAttribute('tabindex', '0');
+    img.setAttribute('role', 'button');
+    img.addEventListener('click', function () { open(img); });
+    img.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); }
+    });
+  });
+
+  closeBtn.addEventListener('click', close);
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !lb.hidden) close();
+  });
+
+  // Mensagens de alunos: uma de cada vez, a rodar automaticamente
+  var track = document.querySelector('.wa');
+  var dots = document.getElementById('wa-dots');
+  if (track && dots) {
+    var slides = track.querySelectorAll('.shot');
+    var idx = 0, paused = false;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function show() {
+      Array.prototype.forEach.call(dots.children, function (d, i) {
+        d.setAttribute('aria-current', i === idx ? 'true' : 'false');
+      });
+    }
+    function go(i) {
+      idx = (i + slides.length) % slides.length;
+      track.scrollTo({ left: idx * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+      show();
+    }
+    slides.forEach(function (_, i) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Mensagem ' + (i + 1));
+      b.addEventListener('click', function () { go(i); });
+      dots.appendChild(b);
+    });
+
+    track.addEventListener('mouseenter', function () { paused = true; });
+    track.addEventListener('mouseleave', function () { paused = false; });
+    track.addEventListener('touchstart', function () { paused = true; }, { passive: true });
+    track.addEventListener('touchend', function () {
+      setTimeout(function () { paused = false; }, 4000);
+    }, { passive: true });
+    track.addEventListener('scroll', function () {
+      var n = Math.round(track.scrollLeft / (track.clientWidth || 1));
+      if (n !== idx && n >= 0 && n < slides.length) { idx = n; show(); }
+    }, { passive: true });
+
+    show();
+    if (!reduce) {
+      setInterval(function () { if (!paused) go(idx + 1); }, 4500);
+    }
+  }
+})();
+</script>
+</body>
